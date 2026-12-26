@@ -1,10 +1,10 @@
 {
   "package": "work.gbm.client.windows",
-  "version": "0.1.26-preview26",
+  "version": "0.1.27-preview27",
   "assets": {
-    "x64": "https://github.com/SuZiYan611/hiddify-app/releases/download/gbm-windows-v0.1.26-preview26/GBM-Windows-x64-Setup.exe"
+    "x64": "https://github.com/SuZiYan611/hiddify-app/releases/download/gbm-windows-v0.1.27-preview27/GBM-Windows-x64-Setup.exe"
   },
   "sha256": {
-    "x64": "34c711e185f9a95705b116aa39aee59784603ce7fce9838f958c633c11e63922"
+    "x64": "439b47032489e73c543db71903a989da72d927715ad0d84cbe159927da198ecd"
   }
 }
